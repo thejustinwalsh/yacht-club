@@ -1,0 +1,39 @@
+{
+  "runtime": "v26.9.0",
+  "warmupRuns": 3,
+  "measuredRuns": 11,
+  "semantics": "exclusive hover selection; toggle Expanded for acted target; Preview = selected && expanded; three trait-specific linked observers per identity",
+  "limits": "single-process microbenchmark; explicit record counts are structural estimates, not heap allocation measurements; no React/render, browser, or cross-device claim",
+  "results": [
+    {
+      "variant": "koota-composition",
+      "targets": 1000,
+      "actionsPerRun": 1000,
+      "linkedObserversPerTrait": 1,
+      "setupMs": 16.948,
+      "medianMsPerRun": 6.399,
+      "medianNsPerAction": 6399.2,
+      "medianNotificationsPerRun": 3001,
+      "totalNotifications": 55999,
+      "deriveEvaluations": 28999,
+      "entityRecords": 1000,
+      "listenerRecords": 3000,
+      "explicitAllocationEstimate": 4000
+    },
+    {
+      "variant": "manual-indexed-events",
+      "targets": 1000,
+      "actionsPerRun": 1000,
+      "linkedObserversPerTrait": 1,
+      "setupMs": 1.088,
+      "medianMsPerRun": 0.32,
+      "medianNsPerAction": 320.1,
+      "medianNotificationsPerRun": 3001,
+      "totalNotifications": 55999,
+      "deriveEvaluations": 27999,
+      "entityRecords": 1000,
+      "listenerRecords": 3000,
+      "explicitAllocationEstimate": 4000
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Yacht Club
+Copyright 2026 Yacht Club contributors
+
+Original Yacht Club application code and the @yacht-club/behaviors package are
+licensed under the Apache License, Version 2.0, except where otherwise noted.
+
+Third-party components retain their own copyrights and licenses. In particular:
+- packages/charts/vendor/glyph-slug: MIT, Poimandres; see its LICENSE files.
+- The vendored three-flatland reference: MIT; see LICENSE.three-flatland.
+- public/fonts: each font's accompanying license applies.
+- Kokoro model artifacts: Apache-2.0 from the named upstream model publishers;
+  artifacts are downloaded separately, with pinned provenance and license.
+- ONNX Runtime assets: supplied by the installed onnxruntime-web package;
+  retain its license when distributing regenerated runtime files.
+
+Dependency licenses are not replaced by the license for this repository.

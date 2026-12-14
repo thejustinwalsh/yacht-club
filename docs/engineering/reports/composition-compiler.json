@@ -1,0 +1,107 @@
+[
+  {
+    "file": "tools/ecs-report/product-showcase.tsx",
+    "kind": "CompileSuccess",
+    "name": "ProductShowcase",
+    "line": 8,
+    "memoSlots": 16
+  },
+  {
+    "file": "tools/ecs-report/composition-proof.tsx",
+    "kind": "CompileSuccess",
+    "name": "PrimitiveExample",
+    "line": 180,
+    "memoSlots": 1
+  },
+  {
+    "file": "tools/ecs-report/composition-proof.tsx",
+    "kind": "CompileSuccess",
+    "name": "Proof",
+    "line": 214,
+    "memoSlots": 34
+  },
+  {
+    "file": "tools/ecs-report/market-showcase.tsx",
+    "kind": "CompileSuccess",
+    "name": "MarketDemoHost",
+    "line": 49,
+    "memoSlots": 9
+  },
+  {
+    "file": "tools/ecs-report/market-showcase.tsx",
+    "kind": "CompileSuccess",
+    "name": "useShowcaseScheduler",
+    "line": 90,
+    "memoSlots": 3
+  },
+  {
+    "file": "tools/ecs-report/market-showcase.tsx",
+    "kind": "CompileSuccess",
+    "name": "MarketShowcase",
+    "line": 130,
+    "memoSlots": 41
+  },
+  {
+    "file": "packages/behaviors/composition-react.tsx",
+    "kind": "CompileSuccess",
+    "name": "CollectionContent",
+    "line": 260,
+    "memoSlots": 16
+  },
+  {
+    "file": "packages/behaviors/composition-react.tsx",
+    "kind": "CompileSuccess",
+    "name": "ViewComponent",
+    "line": 287,
+    "memoSlots": 35
+  },
+  {
+    "file": "packages/behaviors/composition-react.tsx",
+    "kind": "CompileSuccess",
+    "name": "Public",
+    "line": 418,
+    "memoSlots": 8
+  },
+  {
+    "file": "packages/behaviors/composition-react.tsx",
+    "kind": "CompileSuccess",
+    "name": "Part",
+    "line": 432,
+    "memoSlots": 6
+  },
+  {
+    "file": "packages/behaviors/composition-react.tsx",
+    "kind": "CompileSuccess",
+    "name": "CompositionOwner",
+    "line": 458,
+    "memoSlots": 15
+  },
+  {
+    "file": "packages/charts/market-series.tsx",
+    "kind": "CompileSuccess",
+    "name": "MarketSeriesPlot",
+    "line": 191,
+    "memoSlots": 6
+  },
+  {
+    "file": "packages/charts/market-series.tsx",
+    "kind": "CompileSuccess",
+    "name": "MarketSeriesPlotContent",
+    "line": 210,
+    "memoSlots": 185
+  },
+  {
+    "file": "packages/charts/market-series.tsx",
+    "kind": "CompileSuccess",
+    "name": "MarketSeries",
+    "line": 618,
+    "memoSlots": 14
+  },
+  {
+    "file": "packages/ui/follow-y.tsx",
+    "kind": "CompileSuccess",
+    "name": "FollowY",
+    "line": 9,
+    "memoSlots": 15
+  }
+]

@@ -1,0 +1,235 @@
+import * as stylex from "@stylexjs/stylex";
+
+import { tokens } from "../../packages/ui/tokens.stylex";
+
+export const s = stylex.create({
+  page: {
+    backgroundColor: tokens.colorCanvas,
+    color: tokens.colorText,
+    fontFamily: tokens.fontUi,
+    minHeight: "100dvh",
+    padding: {
+      default: "clamp(1rem, 3vw, 4rem)",
+      "@media(min-width:640px) and (max-width:1199px)": "clamp(1.25rem, 3vw, 3rem)",
+      "@media(min-width:1200px)": "clamp(2rem, 4vw, 4rem)",
+    },
+  },
+  frame: {
+    display: "grid",
+    gap: "clamp(32px, 4vw, 48px)",
+    marginInline: "auto",
+    maxWidth: 1380,
+  },
+  header: {
+    display: "grid",
+    gap: tokens.space3,
+    maxWidth: "100%",
+  },
+  eyebrow: {
+    color: tokens.colorAccent,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.6875rem",
+    letterSpacing: "0.16em",
+    textTransform: "uppercase",
+  },
+  title: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(2rem, 4vw, 3.25rem)",
+    letterSpacing: "-0.075em",
+    lineHeight: 0.95,
+    margin: 0,
+    maxWidth: "100%",
+  },
+  intro: { maxWidth: 650 },
+  section: { display: "grid", gap: tokens.space5, minWidth: 0, scrollMarginTop: tokens.space6 },
+  sectionHeading: {
+    display: "flex",
+    flexWrap: "wrap",
+    alignItems: "baseline",
+    justifyContent: "space-between",
+    gap: tokens.space3,
+  },
+  sectionTitle: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(1.5rem, 3vw, 2rem)",
+    letterSpacing: "-0.045em",
+    margin: 0,
+    lineHeight: 1.15,
+  },
+  navigation: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+    paddingBlock: tokens.space3,
+    borderBottom: `1px solid ${tokens.colorBorder}`,
+  },
+  navLink: {
+    display: "inline-flex",
+    alignItems: "center",
+    minHeight: 44,
+    paddingInline: tokens.space3,
+    color: tokens.colorTextMuted,
+    textDecoration: "none",
+    borderRadius: tokens.radiusSm,
+    backgroundColor: { default: "transparent", ":hover": tokens.colorSurfaceRaised },
+    fontSize: "0.875rem",
+    outlineOffset: 3,
+  },
+  codeDisclosure: { color: tokens.colorTextMuted, fontSize: "0.875rem", lineHeight: 1.5 },
+  grid: {
+    display: "grid",
+    gap: tokens.space4,
+    gridTemplateColumns: {
+      default: "minmax(0, 1fr)",
+      "@media(min-width:640px) and (max-width:899px)": "repeat(6, minmax(0, 1fr))",
+      "@media(min-width:900px) and (max-width:1199px)": "repeat(8, minmax(0, 1fr))",
+      "@media(min-width:1200px)": "repeat(12, minmax(0, 1fr))",
+    },
+  },
+  card: {
+    minWidth: 0,
+  },
+  span4: {
+    gridColumn: "1 / -1",
+    "@media(min-width:640px) and (max-width:899px)": {
+      gridColumn: "span 3",
+    },
+    "@media(min-width:900px) and (max-width:1199px)": {
+      gridColumn: "span 4",
+    },
+    "@media(min-width:1200px)": { gridColumn: "span 6" },
+  },
+  span5: {
+    gridColumn: "1 / -1",
+    "@media(min-width:640px) and (max-width:899px)": {
+      gridColumn: "span 6",
+    },
+    "@media(min-width:900px) and (max-width:1199px)": {
+      gridColumn: "span 4",
+    },
+    "@media(min-width:1200px)": { gridColumn: "span 6" },
+  },
+  span7: {
+    gridColumn: "1 / -1",
+    "@media(min-width:640px) and (max-width:899px)": {
+      gridColumn: "span 6",
+    },
+    "@media(min-width:900px) and (max-width:1199px)": {
+      gridColumn: "span 4",
+    },
+    "@media(min-width:1200px)": { gridColumn: "span 7" },
+  },
+  span8: {
+    gridColumn: "1 / -1",
+    "@media(min-width:640px) and (max-width:899px)": {
+      gridColumn: "span 6",
+    },
+    "@media(min-width:900px) and (max-width:1199px)": {
+      gridColumn: "span 8",
+    },
+    "@media(min-width:1200px)": { gridColumn: "span 8" },
+  },
+  spanField: {
+    gridColumn: "1 / -1",
+    "@media(min-width:640px) and (max-width:899px)": {
+      gridColumn: "span 6",
+    },
+    "@media(min-width:900px) and (max-width:1199px)": {
+      gridColumn: "span 8",
+    },
+    "@media(min-width:1200px)": { gridColumn: "span 6" },
+  },
+  full: { gridColumn: "1 / -1" },
+  cardHeader: {
+    alignItems: "start",
+    flexWrap: "wrap",
+    display: "flex",
+    gap: tokens.space3,
+    justifyContent: "space-between",
+    minWidth: 0,
+  },
+  cardTitle: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(1.1rem, 1.7vw, 1.3rem)",
+    letterSpacing: "-0.04em",
+    margin: 0,
+  },
+  cardNumber: {
+    color: tokens.colorTextFaint,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.7rem",
+    whiteSpace: "normal",
+    overflowWrap: "anywhere",
+  },
+  note: { margin: 0 },
+  controls: {
+    display: "grid",
+    gap: tokens.space4,
+    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+    minWidth: 0,
+    "@media(max-width: 639px)": { gridTemplateColumns: "1fr" },
+  },
+  actions: {
+    alignItems: "center",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+    minWidth: 0,
+  },
+  statusLine: {
+    alignItems: "center",
+    display: "flex",
+    gap: tokens.space2,
+    minHeight: 28,
+    flexWrap: "wrap",
+    minWidth: 0,
+  },
+  amountRail: {
+    alignItems: "end",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space4,
+    justifyContent: "space-between",
+    minWidth: 0,
+  },
+  largeAmount: {
+    fontFamily: tokens.fontHero,
+    fontSize: "clamp(3rem, 8vw, 6rem)",
+    lineHeight: 0.9,
+  },
+  rows: { listStyle: "none", margin: 0, padding: 0 },
+  selectionGrid: {
+    display: "grid",
+    gap: tokens.space3,
+    gridTemplateColumns: "minmax(0, 1.4fr) minmax(16rem, 0.8fr)",
+    minWidth: 0,
+    "@media(max-width: 639px)": { gridTemplateColumns: "1fr" },
+  },
+  choices: { display: "grid", gap: tokens.space2, alignContent: "start", minWidth: 0 },
+  detail: {
+    borderTopColor: tokens.colorBorder,
+    borderTopStyle: "solid",
+    borderTopWidth: 1,
+    margin: 0,
+    paddingTop: tokens.space3,
+    overflowWrap: "anywhere",
+  },
+  code: {
+    backgroundColor: tokens.colorSurfaceSubtle,
+    borderRadius: tokens.radiusSm,
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.72rem",
+    lineHeight: 1.55,
+    margin: 0,
+    overflowX: "auto",
+    padding: tokens.space3,
+    whiteSpace: "pre-wrap",
+  },
+  footer: {
+    borderTopColor: tokens.colorBorder,
+    borderTopStyle: "solid",
+    borderTopWidth: 1,
+    paddingTop: tokens.space4,
+  },
+});

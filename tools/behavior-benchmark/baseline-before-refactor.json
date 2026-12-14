@@ -1,0 +1,123 @@
+{
+  "runtime": "v26.9.0",
+  "warmupBatches": 2,
+  "results": [
+    {
+      "targets": 10,
+      "variant": "koota",
+      "setupMs": 1.832,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 1.854,
+      "p95MsPerBatch": 3.786,
+      "medianNsPerDispatch": 1854,
+      "p95NsPerDispatch": 3786,
+      "teardownMs": 0.713
+    },
+    {
+      "targets": 10,
+      "variant": "broadcast",
+      "setupMs": 0.063,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 10000,
+      "medianMsPerBatch": 0.397,
+      "p95MsPerBatch": 0.785,
+      "medianNsPerDispatch": 396.5,
+      "p95NsPerDispatch": 785,
+      "teardownMs": 0.014
+    },
+    {
+      "targets": 10,
+      "variant": "manual-targeted",
+      "setupMs": 0.023,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 0.115,
+      "p95MsPerBatch": 0.166,
+      "medianNsPerDispatch": 114.6,
+      "p95NsPerDispatch": 165.8,
+      "teardownMs": 0.001
+    },
+    {
+      "targets": 100,
+      "variant": "koota",
+      "setupMs": 5.227,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 11.624,
+      "p95MsPerBatch": 19.304,
+      "medianNsPerDispatch": 11624.3,
+      "p95NsPerDispatch": 19304.5,
+      "teardownMs": 1.11
+    },
+    {
+      "targets": 100,
+      "variant": "broadcast",
+      "setupMs": 0.059,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 100000,
+      "medianMsPerBatch": 0.54,
+      "p95MsPerBatch": 0.966,
+      "medianNsPerDispatch": 539.9,
+      "p95NsPerDispatch": 965.7,
+      "teardownMs": 0.002
+    },
+    {
+      "targets": 100,
+      "variant": "manual-targeted",
+      "setupMs": 0.029,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 0.088,
+      "p95MsPerBatch": 0.103,
+      "medianNsPerDispatch": 88.4,
+      "p95NsPerDispatch": 103.3,
+      "teardownMs": 0
+    },
+    {
+      "targets": 1000,
+      "variant": "koota",
+      "setupMs": 55.25,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 104.887,
+      "p95MsPerBatch": 226.647,
+      "medianNsPerDispatch": 104886.6,
+      "p95NsPerDispatch": 226647.2,
+      "teardownMs": 34.837
+    },
+    {
+      "targets": 1000,
+      "variant": "broadcast",
+      "setupMs": 0.364,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 1000000,
+      "medianMsPerBatch": 5.054,
+      "p95MsPerBatch": 5.192,
+      "medianNsPerDispatch": 5054.3,
+      "p95NsPerDispatch": 5192.5,
+      "teardownMs": 0.003
+    },
+    {
+      "targets": 1000,
+      "variant": "manual-targeted",
+      "setupMs": 0.156,
+      "dispatchesPerBatch": 1000,
+      "measuredBatches": 9,
+      "notificationsPerBatch": 2000,
+      "medianMsPerBatch": 0.115,
+      "p95MsPerBatch": 0.258,
+      "medianNsPerDispatch": 115.3,
+      "p95NsPerDispatch": 258.2,
+      "teardownMs": 0.002
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react"],
+  "jsPlugins": [
+    {
+      "name": "react-effect",
+      "specifier": "eslint-plugin-react-you-might-not-need-an-effect"
+    }
+  ],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "warn",
+    "react/error-boundaries": "warn",
+    "react/globals": "warn",
+    "react/immutability": "warn",
+    "react/incompatible-library": "warn",
+    "react/preserve-manual-memoization": "warn",
+    "react/purity": "warn",
+    "react/refs": "warn",
+    "react/set-state-in-effect": "warn",
+    "react/set-state-in-render": "warn",
+    "react/static-components": "warn",
+    "react/unsupported-syntax": "warn",
+    "react/use-memo": "warn",
+    "react-effect/no-derived-state": "warn",
+    "react-effect/no-chain-state-updates": "warn",
+    "react-effect/no-event-handler": "warn",
+    "react-effect/no-adjust-state-on-prop-change": "warn",
+    "react-effect/no-reset-all-state-on-prop-change": "warn",
+    "react-effect/no-pass-live-state-to-parent": "warn",
+    "react-effect/no-pass-data-to-parent": "warn",
+    "react-effect/no-external-store-subscription": "warn",
+    "react-effect/no-initialize-state": "warn"
+  },
+  "ignorePatterns": [
+    "dist/**",
+    "public/sw.js",
+    "public/workbox-v*/**",
+    ".vitexec/**",
+    "docs/engineering/previews/**",
+    "assets/patch/previews/**"
+  ]
+}

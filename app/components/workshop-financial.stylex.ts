@@ -1,0 +1,212 @@
+import * as stylex from "@stylexjs/stylex";
+
+import { tokens } from "../../packages/ui/tokens.stylex";
+
+export const s = stylex.create({
+  section: {
+    containerName: "financial-workshop",
+    containerType: "inline-size",
+    display: "grid",
+    gap: tokens.space6,
+    marginBlock: tokens.space6,
+    minWidth: 0,
+  },
+  header: {
+    alignItems: "end",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space4,
+    justifyContent: "space-between",
+  },
+  eyebrow: {
+    color: tokens.colorAccent,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.6875rem",
+    letterSpacing: "0.16em",
+    margin: 0,
+    textTransform: "uppercase",
+  },
+  title: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(1.75rem, 4vw, 3rem)",
+    letterSpacing: "-0.06em",
+    lineHeight: 0.98,
+    margin: 0,
+    textWrap: "balance",
+  },
+  intro: {
+    color: tokens.colorTextMuted,
+    lineHeight: 1.5,
+    margin: 0,
+    maxWidth: "38rem",
+  },
+  grid: {
+    alignItems: "start",
+    display: "grid",
+    gap: tokens.space4,
+    gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 0.85fr)",
+    minWidth: 0,
+    "@container financial-workshop (max-width: 58rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  lead: {
+    display: "grid",
+    gap: tokens.space5,
+    minWidth: 0,
+  },
+  leadHeader: {
+    alignItems: "start",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space4,
+    justifyContent: "space-between",
+  },
+  heading: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(1.25rem, 2.5vw, 2rem)",
+    letterSpacing: "-0.05em",
+    lineHeight: 1,
+    margin: 0,
+  },
+  meta: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.6875rem",
+    letterSpacing: "0.05em",
+    margin: 0,
+  },
+  hero: {
+    alignItems: "end",
+    display: "grid",
+    gap: tokens.space4,
+    gridTemplateColumns: "minmax(12rem, 0.9fr) minmax(14rem, 1.1fr)",
+    "@media (max-width: 38rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  heroLabel: {
+    color: tokens.colorViolet,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.75rem",
+    letterSpacing: "0.12em",
+    margin: 0,
+    textTransform: "uppercase",
+  },
+  heroAmount: {
+    display: "block",
+    fontFamily: tokens.fontHero,
+    fontSize: "clamp(3.75rem, 10vw, 7rem)",
+    lineHeight: 0.9,
+    letterSpacing: "-0.02em",
+    marginBlock: tokens.space2,
+  },
+  heroContext: {
+    color: tokens.colorTextMuted,
+    fontSize: "1rem",
+    margin: 0,
+  },
+  statRail: {
+    borderInlineStart: `1px solid ${tokens.colorBorder}`,
+    display: "grid",
+    gap: tokens.space4,
+    paddingInlineStart: tokens.space4,
+  },
+  stat: { display: "grid", gap: tokens.space1 },
+  statLabel: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.6875rem",
+    letterSpacing: "0.08em",
+    textTransform: "uppercase",
+  },
+  statValue: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "clamp(1.5rem, 3vw, 2.25rem)",
+    fontVariantNumeric: "tabular-nums",
+    lineHeight: 1,
+  },
+  chart: {
+    minHeight: 300,
+    minWidth: 0,
+  },
+  chartSurface: {
+    height: 300,
+    minHeight: 240,
+    "@media (max-width: 38rem)": {
+      height: 220,
+      minHeight: 220,
+    },
+  },
+  series: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+  },
+  side: {
+    display: "grid",
+    gap: tokens.space4,
+    minWidth: 0,
+  },
+  sideBlock: {
+    display: "grid",
+    gap: tokens.space3,
+    minWidth: 0,
+  },
+  sideHeading: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "1.25rem",
+    letterSpacing: "-0.04em",
+    margin: 0,
+  },
+  flow: { minHeight: 220, minWidth: 0 },
+  flowLabels: {
+    display: "grid",
+    gap: tokens.space2,
+    gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+  },
+  flowLabel: {
+    display: "grid",
+    gap: tokens.space1,
+    minWidth: 0,
+  },
+  dot: { height: 8, width: 8, borderRadius: "50%" },
+  flowName: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontMono,
+    fontSize: "0.6875rem",
+    lineHeight: 1.3,
+  },
+  flowValue: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "1.25rem",
+    fontVariantNumeric: "tabular-nums",
+  },
+  note: {
+    color: tokens.colorTextMuted,
+    fontSize: "0.875rem",
+    lineHeight: 1.5,
+    margin: 0,
+  },
+  actions: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+  },
+  taxGrid: {
+    display: "grid",
+    gap: tokens.space3,
+    gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+    "@media (max-width: 34rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  taxMetric: { display: "grid", gap: tokens.space1 },
+  taxLabel: { color: tokens.colorTextMuted, fontSize: "0.8125rem" },
+  taxValue: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "1.5rem",
+    fontVariantNumeric: "tabular-nums",
+  },
+  divider: { border: 0, borderTop: `1px solid ${tokens.colorBorder}`, margin: 0 },
+});

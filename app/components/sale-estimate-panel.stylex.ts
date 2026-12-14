@@ -1,0 +1,132 @@
+import * as stylex from "@stylexjs/stylex";
+
+import { tokens } from "../../packages/ui/tokens.stylex";
+
+export const styles = stylex.create({
+  root: { display: "grid", gap: tokens.space3, minWidth: 0 },
+  heading: {
+    fontFamily: tokens.fontHeading,
+    fontSize: "1rem",
+    letterSpacing: "-0.04em",
+    marginBlockStart: 0,
+    marginBlockEnd: tokens.space2,
+  },
+  form: {
+    display: "grid",
+    gap: tokens.space3,
+    minWidth: 0,
+  },
+  editor: {
+    borderBlockStartColor: tokens.colorBorder,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 1,
+    minWidth: 0,
+    paddingBlockStart: tokens.space3,
+  },
+  editorBody: { display: "grid", gap: tokens.space3, paddingBlock: tokens.space3 },
+  quantityRow: {
+    alignItems: "end",
+    display: "grid",
+    gap: tokens.space3,
+    gridTemplateColumns: "minmax(10rem, 1fr) auto",
+    minWidth: 0,
+    "@container surface (max-width: 42rem)": {
+      alignItems: "stretch",
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  quantityActions: {
+    alignItems: "center",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+    minWidth: 0,
+    paddingBlockEnd: tokens.space1,
+  },
+  summary: {
+    color: tokens.colorText,
+    cursor: "pointer",
+    fontFamily: tokens.fontUi,
+    fontSize: "0.875rem",
+    fontWeight: 600,
+    lineHeight: 1.4,
+    minHeight: 44,
+    paddingBlock: tokens.space3,
+    textUnderlineOffset: 3,
+  },
+  fields: {
+    display: "grid",
+    gap: tokens.space2,
+    gridTemplateColumns: "minmax(0, 1.25fr) minmax(10rem, 0.75fr)",
+    minWidth: 0,
+    width: "100%",
+    "@container surface (max-width: 36rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  note: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontUi,
+    fontSize: "0.75rem",
+    lineHeight: 1.4,
+    margin: 0,
+  },
+  availability: {
+    borderInlineStartColor: tokens.colorWarning,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 2,
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontUi,
+    lineHeight: 1.4,
+    margin: 0,
+    paddingBlock: tokens.space1,
+    paddingInlineStart: tokens.space2,
+  },
+  consequences: {
+    display: "grid",
+    gap: tokens.space3,
+    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+    minWidth: 0,
+    "@container surface (max-width: 48rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  history: {
+    borderBlockStartColor: tokens.colorBorder,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 1,
+    minWidth: 0,
+    paddingBlockStart: tokens.space3,
+  },
+  worksheet: {
+    borderBlockStartColor: tokens.colorBorder,
+    borderBlockStartStyle: "solid",
+    borderBlockStartWidth: 1,
+    minWidth: 0,
+    paddingBlockStart: tokens.space2,
+  },
+  worksheetFacts: {
+    display: "grid",
+    gap: tokens.space2,
+    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+    marginBlock: tokens.space3,
+    minWidth: 0,
+    "@container surface (max-width: 34rem)": {
+      gridTemplateColumns: "minmax(0, 1fr)",
+    },
+  },
+  factLabel: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontUi,
+    fontSize: "0.75rem",
+    margin: 0,
+  },
+  factValue: {
+    color: tokens.colorText,
+    fontFamily: tokens.fontUi,
+    fontSize: "0.875rem",
+    fontWeight: 600,
+    margin: 0,
+    overflowWrap: "anywhere",
+  },
+});

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111014" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Yacht Club is offline</title>
+    <link rel="stylesheet" href="/offline-runtime/offline-app.css" />
+    <script type="module" src="/offline-runtime/offline-app.js"></script>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; }
+      #offline-fallback { max-width: 40rem; margin: auto; padding: 24px; font: 1rem/1.6 system-ui, sans-serif; }
+      #offline-fallback a { display: inline-block; padding-block: 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="offline-root" style="width:100%">
+    <main id="offline-fallback">
+      <h1>Yacht Club is offline.</h1>
+      <p>Reconnect for current records. An encrypted snapshot, if saved on this device, requires local unlock.</p>
+      <a href="/plan">Try again</a>
+    </main>
+  </div>
+  </body>
+</html>

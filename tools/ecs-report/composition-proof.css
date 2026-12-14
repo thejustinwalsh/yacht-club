@@ -1,0 +1,681 @@
+.composition-proof {
+  margin-top: 24px;
+}
+.composition-step {
+  padding-block: 28px 44px;
+  border-top: 1px solid var(--colorBorder);
+}
+.composition-step-heading {
+  margin-bottom: 24px;
+}
+.composition-step-heading > span {
+  font:
+    10px "IBM Plex Mono",
+    monospace;
+  color: var(--colorViolet);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.composition-step-heading h3 {
+  font:
+    500 clamp(26px, 4vw, 38px)/1.1 "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.055em;
+  margin: 10px 0;
+}
+.composition-step-heading p {
+  color: var(--colorTextMuted);
+  font-size: 13px;
+  margin: 0;
+}
+.composition-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.composition-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--colorBorder);
+  color: var(--colorText);
+  background: var(--colorSurface);
+  border-radius: 10px;
+  font:
+    500 13px "Inter",
+    sans-serif;
+  text-align: left;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 14px;
+  transition:
+    transform 140ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 140ms ease;
+}
+.composition-choice:active,
+.composition-disclosure:active,
+.composition-zoom:active {
+  transform: scale(0.98);
+}
+.composition-choice:focus-visible,
+.composition-disclosure:focus-visible,
+.composition-zoom:focus-visible,
+.composition-table-wrap button:focus-visible {
+  outline: 2px solid var(--colorViolet);
+  outline-offset: 4px;
+}
+.composition-choice[data-chosen="true"] {
+  background: color-mix(in srgb, var(--colorViolet) 9%, var(--colorSurface));
+  border-color: var(--colorViolet);
+}
+.composition-choice[aria-pressed="true"] .composition-choice-mark {
+  background: var(--colorViolet);
+  color: var(--colorSurface);
+}
+.composition-choice-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  margin-left: auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--colorSurfaceRaised);
+  color: var(--colorTextMuted);
+}
+.composition-choice--tile {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 24px;
+  min-height: 208px;
+  border-radius: 16px;
+}
+.composition-choice--tile .composition-choice-mark {
+  grid-column: 2;
+  grid-row: 2;
+}
+.composition-tile-copy {
+  display: grid;
+  gap: 7px;
+}
+.composition-tile-copy strong {
+  font:
+    500 22px "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.045em;
+}
+.composition-tile-copy small {
+  color: var(--colorTextMuted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+.composition-tile-glyph {
+  --glyph-color: var(--colorViolet);
+  display: flex;
+  align-items: end;
+  width: 74px;
+  height: 60px;
+  gap: 5px;
+  grid-column: 1 / -1;
+  padding-bottom: 12px;
+}
+.composition-tile-glyph i {
+  width: 18px;
+  height: 32px;
+  border-radius: 4px 4px 1px 1px;
+  background: var(--glyph-color);
+  opacity: 0.35;
+}
+.composition-tile-glyph i:nth-child(2) {
+  height: 48px;
+  opacity: 0.7;
+}
+.composition-tile-glyph i:nth-child(3) {
+  height: 38px;
+  opacity: 1;
+}
+.composition-tile-glyph--orange {
+  --glyph-color: var(--colorAccent);
+}
+.composition-tile-glyph--acid {
+  --glyph-color: var(--colorSuccess);
+}
+.composition-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: stretch;
+}
+.composition-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.composition-note {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 16px;
+  background: var(--colorSurface);
+}
+.composition-note[data-preview="true"] {
+  border-color: var(--colorViolet);
+  box-shadow: inset 0 3px var(--colorViolet);
+}
+.composition-note-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.composition-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--colorTextFaint);
+}
+[data-preview="true"] .composition-dot {
+  background: var(--colorViolet);
+}
+.composition-note-art {
+  display: grid;
+  gap: 7px;
+  padding: 25px 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  background: var(--colorSurfaceSubtle);
+  border: 1px solid var(--colorBorder);
+}
+.composition-note-art span {
+  height: 6px;
+  width: 84%;
+  background: color-mix(in srgb, var(--colorViolet) 25%, var(--colorBorder));
+  border-radius: 2px;
+}
+.composition-note-art span:first-child {
+  width: 34%;
+  height: 12px;
+  background: var(--colorViolet);
+  margin-bottom: 6px;
+}
+.composition-note-art span:nth-child(3) {
+  width: 64%;
+}
+.composition-note-art span:nth-child(4) {
+  width: 74%;
+}
+.composition-note-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 22px 0 16px;
+}
+.composition-note-title h3 {
+  font:
+    500 25px "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.055em;
+  margin: 0;
+}
+.composition-note-title > span {
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: var(--colorSurfaceRaised);
+  color: var(--colorTextMuted);
+  font:
+    9px "IBM Plex Mono",
+    monospace;
+}
+.composition-note .actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.composition-disclosure {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  background: transparent;
+  color: var(--colorTextMuted);
+  border: 0;
+  padding: 10px 2px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.composition-disclosure span {
+  font-size: 20px;
+}
+.composition-disclosure[aria-expanded="true"] span {
+  transform: rotate(45deg);
+}
+.composition-details {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--colorBorder);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.composition-details p {
+  color: var(--colorTextMuted);
+  margin: 6px 0 0;
+}
+.composition-details[hidden] {
+  display: none;
+}
+.composition-result {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  font:
+    10px "IBM Plex Mono",
+    monospace;
+  color: var(--colorTextMuted);
+}
+.composition-result::before {
+  content: "";
+  display: block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+[data-preview="true"] .composition-result {
+  color: var(--colorViolet);
+}
+.composition-equation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  border: 1px dashed var(--colorBorder);
+  border-radius: 16px;
+  padding: 30px;
+  background: radial-gradient(
+    ellipse,
+    color-mix(in srgb, var(--colorViolet) 6%, transparent),
+    transparent 70%
+  );
+}
+.composition-equation > span {
+  font:
+    500 17px "Space Grotesk",
+    sans-serif;
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: 1px solid var(--colorBorder);
+}
+.composition-equation b {
+  color: var(--colorTextFaint);
+  font-weight: 400;
+}
+.composition-equation > strong {
+  color: var(--colorViolet);
+  font:
+    500 21px "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.025em;
+}
+.composition-equation small {
+  color: var(--colorTextMuted);
+  font-size: 11px;
+}
+.composition-lens {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--colorBorder);
+}
+.composition-zoom {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--colorTextMuted);
+  padding: 6px 0;
+  min-height: 32px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.composition-zoom svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.composition-lens output,
+.composition-map output {
+  font:
+    11px "IBM Plex Mono",
+    monospace;
+  color: var(--colorViolet);
+}
+.composition-map {
+  margin-top: 18px;
+  padding: 22px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle, var(--colorBorder) 1px, transparent 1px) 0 0 / 14px 14px,
+    var(--colorSurfaceSubtle);
+}
+.composition-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.composition-map-nodes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+.composition-choice--point {
+  min-height: 64px;
+  font-family: "Space Grotesk", sans-serif;
+  box-shadow: 0 8px 20px #00000008;
+}
+.composition-map-edge {
+  width: clamp(20px, 9vw, 120px);
+  height: 1px;
+  background: var(--colorViolet);
+  position: relative;
+  flex-shrink: 1;
+}
+.composition-map-edge::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: -3px;
+  border-left: 5px solid var(--colorViolet);
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+}
+.composition-table-wrap {
+  overflow-x: auto;
+  margin-top: 18px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 12px;
+}
+.composition-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+.composition-table-wrap th,
+.composition-table-wrap td {
+  padding: 14px 18px;
+}
+.composition-table-wrap thead {
+  color: var(--colorTextFaint);
+  font-size: 10px;
+  background: var(--colorSurfaceSubtle);
+}
+.composition-table-wrap tbody tr {
+  border-top: 1px solid var(--colorBorder);
+}
+.composition-table-wrap tbody tr[data-chosen="true"] {
+  background: color-mix(in srgb, var(--colorViolet) 7%, var(--colorSurface));
+}
+.composition-table-wrap button {
+  display: flex;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--colorText);
+  cursor: pointer;
+  min-height: 24px;
+  font-weight: 500;
+}
+.composition-table-wrap button span {
+  color: var(--colorViolet);
+}
+.composition-table-status {
+  font:
+    10px "IBM Plex Mono",
+    monospace;
+  color: var(--colorTextMuted);
+}
+[data-chosen="true"] .composition-table-status {
+  color: var(--colorViolet);
+}
+.composition-lifecycle {
+  margin: 0 0 16px;
+}
+.composition-lifecycle > summary,
+.composition-isolation > summary {
+  font-size: 11px;
+  color: var(--colorTextMuted);
+  cursor: pointer;
+  padding-block: 12px;
+}
+.composition-toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+.composition-toolbar .mono {
+  margin-left: auto;
+  font-size: 10px;
+  color: var(--colorTextMuted);
+}
+.composition-isolation {
+  margin-top: 18px;
+}
+.composition-isolation .composition-note {
+  max-width: 540px;
+}
+.showcase-story {
+  padding: 52px 0 10px;
+}
+.showcase-story-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin-top: 24px;
+}
+.showcase-story-steps li {
+  padding: 18px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+.showcase-story-index,
+.showcase-story-api {
+  font:
+    10px "IBM Plex Mono",
+    monospace;
+  color: var(--colorViolet);
+}
+.showcase-story-steps li > div {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+.showcase-story-steps h3 {
+  margin: 0;
+  font:
+    500 17px "Space Grotesk",
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+.showcase-story-steps p,
+.showcase-story-foot {
+  font-size: 11px;
+  color: var(--colorTextMuted);
+  line-height: 1.5;
+}
+.showcase-story-api {
+  grid-column: 2;
+  grid-row: 1;
+  color: var(--colorTextMuted);
+}
+@media (hover: hover) and (pointer: fine) {
+  .composition-choice:hover {
+    background: color-mix(in srgb, var(--colorViolet) 6%, var(--colorSurface));
+  }
+}
+@media (max-width: 740px) {
+  .composition-tiles,
+  .composition-pair,
+  .composition-cards,
+  .showcase-story-steps {
+    grid-template-columns: 1fr;
+  }
+  .composition-choice--tile {
+    min-height: 100px;
+    grid-template-columns: 56px 1fr auto;
+    padding: 18px;
+  }
+  .composition-tile-glyph {
+    grid-column: 1;
+    width: 52px;
+    height: 52px;
+    grid-row: 1;
+    padding: 0;
+    gap: 3px;
+  }
+  .composition-tile-glyph i {
+    width: 12px;
+  }
+  .composition-choice--tile .composition-choice-mark {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .composition-equation {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 22px 18px;
+  }
+  .composition-equation small {
+    width: 100%;
+    text-align: center;
+  }
+  .composition-equation > span {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .composition-note {
+    padding: 18px;
+  }
+  .composition-map {
+    padding: 18px 12px;
+  }
+  .composition-choice--point {
+    font-size: 11px;
+    gap: 6px;
+    padding: 8px;
+  }
+  .composition-choice--point .composition-choice-mark {
+    width: 18px;
+    height: 18px;
+  }
+  .composition-toolbar .mono {
+    margin-left: 0;
+    width: 100%;
+  }
+  .composition-step {
+    padding-bottom: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .composition-choice,
+  .composition-disclosure,
+  .composition-zoom {
+    transition: none;
+  }
+  .composition-choice:active,
+  .composition-disclosure:active,
+  .composition-zoom:active {
+    transform: none;
+  }
+}
+.product-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+  padding: 28px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 18px;
+  background: var(--colorSurface);
+}
+.product-showcase h3 {
+  margin: 8px 0;
+  font-size: 28px;
+}
+.product-showcase p {
+  margin: 0;
+  color: var(--colorTextMuted);
+  font-size: 14px;
+}
+.product-disclosure-trigger {
+  width: 100%;
+  text-align: left;
+}
+.product-disclosure-panel {
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid var(--colorBorder);
+  border-radius: 10px;
+}
+.product-inventory-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.product-inventory-item div {
+  display: grid;
+  gap: 6px;
+}
+.product-inventory-item span {
+  color: var(--colorTextMuted);
+  font-size: 12px;
+}
+.product-disclosure-panel output,
+.product-open-count {
+  display: block;
+  margin-top: 12px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: var(--colorTextMuted);
+}
+.product-open-count {
+  grid-column: 2;
+  margin-top: -12px;
+}
+@media (max-width: 740px) {
+  .product-showcase {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 16px;
+  }
+  .product-open-count {
+    grid-column: 1;
+    margin: 0;
+  }
+  .product-inventory-item {
+    flex-wrap: wrap;
+  }
+}

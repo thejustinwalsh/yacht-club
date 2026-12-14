@@ -1,0 +1,54 @@
+{
+  "engine": "Kokoro-82M",
+  "runtime": "kokoro 0.9.4 / CPU",
+  "sampleRate": 24000,
+  "syntheticDemo": true,
+  "selected": null,
+  "auditions": [
+    {
+      "id": "steady",
+      "voice": "am_michael",
+      "speed": 0.94,
+      "file": "steady.wav",
+      "seconds": 20.825,
+      "generationSeconds": 3.61
+    },
+    {
+      "id": "warm",
+      "voice": "am_fenrir",
+      "speed": 0.94,
+      "file": "warm.wav",
+      "seconds": 17.925,
+      "generationSeconds": 2.77
+    },
+    {
+      "id": "whimsy",
+      "voice": "80% am_michael + 20% am_puck",
+      "speed": 0.96,
+      "file": "whimsy.wav",
+      "seconds": 19.6,
+      "generationSeconds": 2.35
+    },
+    {
+      "id": "warm_calm",
+      "voice": "am_fenrir",
+      "speed": 0.92,
+      "file": "warm_calm.wav",
+      "transcript": "audition-calm.txt",
+      "seconds": 18.375,
+      "generationSeconds": 2.32
+    },
+    {
+      "id": "warm_even",
+      "voice": "85% am_fenrir + 15% am_michael",
+      "speed": 0.94,
+      "file": "warm_even.wav",
+      "transcript": "audition-calm.txt",
+      "seconds": 18.5,
+      "generationSeconds": 2.32
+    }
+  ],
+  "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "preferredBase": "warm",
+  "direction": "Calm, content robot; warm happy presence, restrained pitch and emphasis, no coaching or condescension."
+}

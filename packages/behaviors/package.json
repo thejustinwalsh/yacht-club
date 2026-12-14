@@ -1,0 +1,32 @@
+{
+  "name": "@yacht-club/behaviors",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scoped Koota UI behavior composition and committed trait subscriptions",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./core.ts",
+    "./react": "./react.tsx",
+    "./composition": "./composition.ts",
+    "./composition/react": "./composition-react.tsx",
+    "./schema": "./schema.ts",
+    "./selection": "./selection.ts",
+    "./chart-inspection": "./chart-inspection.ts",
+    "./chart-inspection/react": "./chart-inspection-react.tsx",
+    "./trait-channel": "./trait-channel.ts",
+    "./scheduler": "./demand-scheduler.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test selection.test.ts chart-inspection.test.ts trait-channel.test.ts interaction.test.ts extension.test.ts demand-scheduler.test.ts follow.test.ts composition.test.ts composition-collection.test.ts composition-inputs.test.ts"
+  },
+  "peerDependencies": {
+    "koota": "0.6.6",
+    "react": "^19.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

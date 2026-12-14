@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="256" viewBox="0 0 1536 256">
+<!-- Six fixed-size frames: open, quarter, half, closed, happy crescent emote, focused upper lid.
+     Alpha occludes the original eyes; RGB adds the warm happy emote. -->
+<defs><clipPath id="eye"><ellipse cx="128" cy="128" rx="125" ry="125"/></clipPath></defs>
+<g fill="#000">
+ <g transform="translate(256)" clip-path="url(#eye)"><path d="M0 0H256V56Q128 76 0 56Z"/></g>
+ <g transform="translate(512)" clip-path="url(#eye)"><path d="M0 0H256V120Q128 140 0 120Z"/></g>
+ <g transform="translate(768)" clip-path="url(#eye)"><rect width="256" height="256"/></g>
+ <g transform="translate(1024)" clip-path="url(#eye)"><rect width="256" height="256"/><path d="M54 115Q128 39 202 115" fill="none" stroke="#ffb64d" stroke-width="15" stroke-linecap="round"/></g>
+ <g transform="translate(1280)" clip-path="url(#eye)"><path d="M0 0H256V76Q128 90 0 76Z"/></g>
+</g></svg>

@@ -1,0 +1,233 @@
+@layer report {
+  .api-proposal {
+    padding-block: 40px;
+  }
+  .proposal-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .proposal-heading h2 {
+    margin: 8px 0 10px;
+    font-size: clamp(30px, 4vw, 49px);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+  }
+  .proposal-heading p {
+    margin: 0;
+    max-width: 680px;
+    color: var(--colorTextMuted);
+    font-size: 14px;
+  }
+  .proposal-badge {
+    flex-shrink: 0;
+    padding: 7px 10px;
+    border: 1px solid var(--colorBorder);
+    border-radius: 5px;
+    font:
+      10px/1.4 "IBM Plex Mono",
+      monospace;
+    color: var(--colorTextMuted);
+  }
+  .proposal-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .proposal-tabs button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 8px 15px;
+    border: 1px solid var(--colorBorder);
+    border-radius: 6px;
+    background: var(--colorSurface);
+    color: var(--colorTextMuted);
+  }
+  .proposal-tabs button span {
+    font:
+      10px "IBM Plex Mono",
+      monospace;
+    color: var(--colorTextFaint);
+  }
+  .proposal-tabs button[aria-selected="true"] {
+    color: var(--colorPrimaryText);
+    background: var(--colorPrimary);
+    border-color: var(--colorPrimary);
+  }
+  .proposal-tabs button[aria-selected="true"] span {
+    color: inherit;
+    opacity: 0.7;
+  }
+  .proposal-panel[hidden] {
+    display: none;
+  }
+  .proposal-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 16px;
+  }
+  .proposal-source {
+    min-width: 0;
+  }
+  .proposal-source .code-block {
+    margin: 0;
+    height: 100%;
+  }
+  .proposal-source .code-head {
+    min-height: 46px;
+    padding-right: 60px;
+    color: var(--colorTextMuted);
+  }
+  .proposal-source .code-block pre {
+    padding: 18px 22px;
+    font-size: 12px;
+    line-height: 1.7;
+    max-height: 550px;
+  }
+  .proposal-contract {
+    border: 1px solid var(--colorBorder);
+    border-radius: 8px;
+    background: var(--colorSurface);
+    padding: 21px;
+    min-width: 0;
+    align-self: start;
+  }
+  .proposal-contract h3 {
+    font-size: 20px;
+    margin: 9px 0 14px;
+    letter-spacing: -0.04em;
+  }
+  .proposal-contract p {
+    font-size: 12px;
+    color: var(--colorTextMuted);
+    margin: 12px 0 0;
+  }
+  .proposal-contract dl {
+    margin: 0;
+  }
+  .proposal-contract dt {
+    color: var(--colorTextMuted);
+    font:
+      10px "IBM Plex Mono",
+      monospace;
+    margin-top: 16px;
+  }
+  .proposal-contract dd {
+    margin: 5px 0 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+  .proposal-contract code {
+    font:
+      11px/1.6 "IBM Plex Mono",
+      monospace;
+  }
+  .proposal-equation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin: 17px 0;
+  }
+  .proposal-equation b {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 7px;
+    border: 1px solid var(--colorBorder);
+    font:
+      32px Anton,
+      sans-serif;
+  }
+  .proposal-equation b:first-child {
+    color: var(--colorAccent);
+  }
+  .proposal-equation b:nth-of-type(2) {
+    color: var(--colorViolet);
+  }
+  .proposal-equation b:last-child {
+    background: var(--colorPrimary);
+    color: var(--colorPrimaryText);
+    border-color: var(--colorPrimary);
+  }
+  .proposal-trace {
+    display: grid;
+    gap: 7px;
+  }
+  .proposal-trace div {
+    padding: 10px 12px;
+    border: 1px solid var(--colorBorder);
+    border-radius: 5px;
+    font-size: 12px;
+  }
+  .proposal-trace div:nth-child(1) {
+    border-inline-start: 3px solid var(--colorAccent);
+  }
+  .proposal-trace div:nth-child(2) {
+    border-inline-start: 3px solid var(--colorViolet);
+  }
+  .proposal-trace div:nth-child(3) {
+    border-inline-start: 3px solid var(--colorPrimary);
+  }
+  .proposal-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+    align-items: center;
+    margin-top: 14px;
+    font-size: 11px;
+    color: var(--colorTextMuted);
+  }
+  .proposal-foot strong {
+    color: var(--colorText);
+    font-weight: 500;
+  }
+  .proposal-foot a {
+    margin-left: auto;
+  }
+  @media (max-width: 960px) {
+    .proposal-panel {
+      grid-template-columns: minmax(0, 1fr) 235px;
+      gap: 12px;
+    }
+    .proposal-contract {
+      padding: 16px;
+    }
+    .proposal-source .code-block pre {
+      padding: 16px;
+      font-size: 11px;
+    }
+  }
+  @media (max-width: 740px) {
+    .proposal-heading {
+      flex-direction: column;
+      gap: 12px;
+    }
+    .proposal-panel {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .proposal-tabs button {
+      padding-inline: 10px;
+      font-size: 11px;
+    }
+    .proposal-source .code-block pre {
+      max-height: 460px;
+    }
+    .proposal-contract {
+      padding: 18px;
+    }
+    .proposal-equation {
+      justify-content: start;
+      gap: 16px;
+    }
+    .proposal-foot a {
+      margin-left: 0;
+    }
+  }
+}

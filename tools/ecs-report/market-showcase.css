@@ -1,0 +1,205 @@
+@layer report {
+  .market-showcase {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(22px, 3.5vw, 42px);
+    border: 1px solid var(--colorBorder);
+    border-radius: 10px;
+    background:
+      radial-gradient(
+        ellipse at 93% 2%,
+        color-mix(in srgb, var(--colorViolet) 10%, transparent),
+        transparent 35%
+      ),
+      var(--colorSurface);
+    box-shadow: var(--shadowSurface, 0 14px 36px rgba(0, 0, 0, 0.16));
+  }
+
+  .market-showcase::before {
+    position: absolute;
+    top: 0;
+    left: clamp(22px, 3.5vw, 42px);
+    width: 92px;
+    height: 2px;
+    background: var(--colorAccent);
+    box-shadow: 0 0 20px color-mix(in srgb, var(--colorAccent) 58%, transparent);
+    content: "";
+  }
+
+  .market-showcase-head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--colorBorder);
+  }
+
+  .market-showcase-title {
+    min-width: 0;
+  }
+  .market-showcase-kicker,
+  .market-showcase-symbol,
+  .market-showcase-sample,
+  .market-showcase-foot {
+    font-family: "IBM Plex Mono", monospace;
+    letter-spacing: 0.025em;
+  }
+
+  .market-showcase-kicker {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--colorTextFaint);
+    font-size: 10px;
+    text-transform: uppercase;
+  }
+
+  .market-showcase-title h2 {
+    font:
+      500 clamp(26px, 3.5vw, 42px)/1.02 "Space Grotesk",
+      sans-serif;
+    letter-spacing: -0.065em;
+  }
+
+  .market-showcase-title p {
+    margin: 9px 0 0;
+    color: var(--colorTextMuted);
+    font-size: 13px;
+  }
+
+  .market-showcase-quote {
+    display: grid;
+    justify-items: end;
+    gap: 4px;
+    flex: 0 0 auto;
+    text-align: right;
+  }
+
+  .market-showcase-symbol {
+    color: var(--colorTextFaint);
+    font-size: 9px;
+  }
+
+  .market-showcase-quote strong {
+    color: var(--colorText);
+    font:
+      400 clamp(38px, 6vw, 68px)/0.92 Anton,
+      sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.035em;
+    white-space: nowrap;
+  }
+
+  .market-showcase-sample {
+    color: var(--colorAccent);
+    font-size: 9px;
+  }
+
+  .market-showcase-chart {
+    padding-top: 20px;
+  }
+
+  .market-showcase-series {
+    height: clamp(290px, 36vw, 390px) !important;
+  }
+
+  .market-showcase-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding-top: 14px;
+    border-top: 1px solid var(--colorBorder);
+    color: var(--colorTextFaint);
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .market-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 16px 0;
+  }
+  .market-shortcut {
+    display: grid;
+    gap: 5px;
+    text-align: left;
+    padding: 12px;
+    border: 1px solid var(--colorBorder);
+    border-radius: 8px;
+    background: var(--colorSurfaceRaised);
+    color: var(--colorText);
+    min-height: 58px;
+  }
+  .market-shortcut span {
+    font:
+      10px "IBM Plex Mono",
+      monospace;
+    color: var(--colorTextMuted);
+  }
+  .market-shortcut strong {
+    font:
+      500 15px "Space Grotesk",
+      sans-serif;
+  }
+  .market-shortcut[data-selected="true"] {
+    background: color-mix(in srgb, var(--colorViolet) 15%, var(--colorSurface));
+    border-color: var(--colorViolet);
+  }
+  .market-proof-controls {
+    margin: 12px 0;
+    font-size: 12px;
+  }
+  .market-proof-controls summary {
+    cursor: pointer;
+    padding: 10px 0;
+  }
+  .market-proof-controls > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .market-proof-controls button {
+    min-height: 40px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--colorBorder);
+    background: var(--colorSurfaceRaised);
+    color: var(--colorText);
+  }
+
+  @media (max-width: 640px) {
+    .market-showcase {
+      padding: 22px 16px 16px;
+    }
+    .market-showcase::before {
+      left: 16px;
+    }
+    .market-showcase-head {
+      align-items: start;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .market-showcase-quote {
+      justify-items: start;
+      text-align: left;
+    }
+    .market-showcase-quote strong {
+      font-size: 54px;
+    }
+    .market-showcase-series {
+      height: 290px !important;
+    }
+    .market-showcase-foot {
+      align-items: start;
+      flex-direction: column;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .market-showcase * {
+      scroll-behavior: auto;
+    }
+  }
+}

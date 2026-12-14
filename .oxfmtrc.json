@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": [
+    "dist/**",
+    "public/sw.js",
+    "public/workbox-v*/**",
+    ".vitexec/**",
+    "docs/engineering/previews/**",
+    "assets/patch/previews/**"
+  ]
+}

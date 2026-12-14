@@ -1,0 +1,63 @@
+@layer report {
+  .component-lab { border: 1px solid var(--colorBorder); border-radius: 12px; overflow: hidden; }
+  .lab-toolbar { display:flex; gap:16px; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:18px 20px; border-bottom:1px solid var(--colorBorder); }
+  .lab-toolbar > div { display:flex; flex-wrap:wrap; gap:6px; }
+  .lab-toolbar .mono { font-size:10px; }
+  .lab-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:20px; }
+  .lab-card { transition:border-color 160ms cubic-bezier(.22,1,.36,1),background-color 160ms cubic-bezier(.22,1,.36,1); }
+  .lab-card[data-selected="true"] { border-color:var(--colorViolet); background:color-mix(in srgb,var(--colorViolet) 8%,var(--colorSurface)); }
+  .lab-card h3 { font:600 24px 'Space Grotesk',sans-serif; margin:18px 0; }
+  .lab-card-heading { display:flex; justify-content:space-between; gap:10px; align-items:center; flex-wrap:wrap; }
+  .lab-card-heading .mono { font-size:9px; }
+  .lab-status { font:11px Inter,sans-serif; color:var(--colorTextMuted); white-space:nowrap; }
+  .lab-progress { height:4px; border-radius:2px; background:var(--colorBorder); margin-bottom:12px; }
+  .lab-progress span { display:block; height:100%; border-radius:inherit; }
+  .lab-card button { justify-content:flex-start; padding-inline:0; }
+  .lab-edit-disclosure { border-top:1px solid var(--colorBorder); margin-top:8px; padding-top:12px; font-size:12px; }
+  .lab-edit-disclosure summary { cursor:pointer; min-height:28px; }
+  .lab-editor { display:grid; gap:12px; margin-top:12px; }
+  .lab-editor label { display:grid; gap:6px; color:var(--colorTextMuted); }
+  .lab-editor input,.lab-editor textarea { box-sizing:border-box; width:100%; min-width:0; padding:10px; border:1px solid var(--colorBorder); border-radius:6px; background:var(--colorField); color:var(--colorText); font:13px Inter,sans-serif; }
+  .lab-editor textarea { resize:vertical; }
+  .lab-editor input:focus-visible,.lab-editor textarea:focus-visible { outline:2px solid var(--colorFocus); outline-offset:2px; }
+  .lab-editor button { justify-self:start; }
+  .lab-bottom { display:grid; grid-template-columns:1.5fr 1fr; border-top:1px solid var(--colorBorder); }
+  .lab-table-wrap { min-width:0; overflow:auto; padding:12px 20px; }
+  .lab-table { width:100%; border-collapse:collapse; font-size:12px; }
+  .lab-table th { text-align:left; color:var(--colorTextMuted); font-weight:500; padding:12px 0; }
+  .lab-table td { border-top:1px solid var(--colorBorder); padding:4px 0; }
+  .lab-table td:first-child { padding-right:8px; }
+  .lab-table button { justify-content:flex-start; padding-inline:0; }
+  .lab-table button[data-selected="true"] { color:var(--colorViolet); }
+  .lab-inspector { border-left:1px solid var(--colorBorder); padding:24px; min-width:0; }
+  .lab-inspector h3 { margin:14px 0 8px; font-size:23px; }
+  .lab-inspector p { font-size:13px; color:var(--colorTextMuted); min-height:42px; }
+  .lab-inspector output { font:11px 'IBM Plex Mono',monospace; color:var(--colorViolet); }
+  .lab-map { position:relative; display:grid; grid-template-columns:repeat(3,1fr); padding:20px 30px; border-top:1px solid var(--colorBorder); }
+  .lab-map > svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .lab-map path { fill:none; stroke:var(--colorBorderStrong); stroke-width:1; }
+  .lab-map-point { position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; min-height:72px; justify-content:center; background:none; border:0; color:var(--colorTextMuted); font:12px Inter,sans-serif; cursor:pointer; }
+  .lab-map-dot { width:14px; height:14px; border-radius:50%; outline:5px solid var(--colorCanvas); }
+  .lab-map-point[data-selected="true"] { color:var(--colorText); }
+  .lab-map-point[data-selected="true"] .lab-map-dot { box-shadow:0 0 0 8px color-mix(in srgb,var(--colorViolet) 25%,transparent); }
+  .lab-map-point:focus-visible { outline:2px solid var(--colorFocus); outline-offset:2px; border-radius:6px; }
+  .lab-footnote { margin:0; padding:12px 20px; border-top:1px solid var(--colorBorder); color:var(--colorTextMuted); font-size:12px; }
+  .lab-compact .lab-card h3 { margin-block:12px; font-size:20px; }
+  .lab-compact .lab-progress { display:none; }
+  @media(max-width:740px) {
+    .lab-cards { grid-template-columns:1fr; padding:12px; }
+    .lab-bottom { grid-template-columns:1fr; }
+    .lab-inspector { border-left:0; border-top:1px solid var(--colorBorder); padding:20px; }
+    .lab-card h3 { margin-block:10px; }
+    .lab-toolbar { padding:16px 12px; }
+    .lab-map { padding-inline:12px; }
+  }
+  @media(prefers-reduced-motion:reduce) { .lab-card { transition:none; } }
+}
+
+/* Scoped role projection deliberately overrides the primitive's high-specificity atomic defaults. */
+.lab-card[data-selected="true"] {
+  border-color: var(--colorViolet) !important;
+  background-color: color-mix(in srgb,var(--colorViolet) 8%,var(--colorSurface)) !important;
+}
+.lab-table button[data-selected="true"] { color: var(--colorViolet) !important; }

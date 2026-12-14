@@ -1,0 +1,71 @@
+{
+  "assets": [
+    {
+      "path": "config.json",
+      "sha256": "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f",
+      "sizeBytes": 44,
+      "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/config.json",
+      "upstreamObjectId": "790faf216e7e3f490e71e8bc80df79ed8941101c"
+    },
+    {
+      "path": "tokenizer.json",
+      "sha256": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34",
+      "sizeBytes": 3497,
+      "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer.json",
+      "upstreamObjectId": "4280f55fc1c32211bc9bb4d55545759a00054ecd"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "sha256": "be1cb066d6ef6b074b3f15e6a6dd21ac88ff3cdaedf325f0aaed686c70f75d20",
+      "sizeBytes": 113,
+      "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/tokenizer_config.json",
+      "upstreamObjectId": "5c81e9a3a06db9139900d6ee5b60e8bb701ccb0b"
+    },
+    {
+      "path": "onnx/model.onnx",
+      "sha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb",
+      "sizeBytes": 325532232,
+      "source": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model.onnx",
+      "upstreamObjectId": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb"
+    },
+    {
+      "path": "voices/am_fenrir.bin",
+      "sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+      "sizeBytes": 522240,
+      "source": "npm:kokoro-js@1.2.1/voices/am_fenrir.bin",
+      "upstreamObjectId": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "sizeBytes": 11357,
+      "source": "npm:kokoro-js@1.2.1/LICENSE (Apache-2.0 text)"
+    },
+    {
+      "path": "ort/ort-wasm-simd-threaded.jsep.mjs",
+      "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9",
+      "sizeBytes": 44484,
+      "source": "npm:onnxruntime-web@1.22.0-dev.20250409-89f8206ba4/dist/ort-wasm-simd-threaded.jsep.mjs"
+    },
+    {
+      "path": "ort/ort-wasm-simd-threaded.jsep.wasm",
+      "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39",
+      "sizeBytes": 21596019,
+      "source": "npm:onnxruntime-web@1.22.0-dev.20250409-89f8206ba4/dist/ort-wasm-simd-threaded.jsep.wasm"
+    }
+  ],
+  "formatVersion": 1,
+  "license": {
+    "localText": "LICENSE",
+    "modelCard": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+    "spdx": "Apache-2.0"
+  },
+  "model": {
+    "id": "onnx-community/Kokoro-82M-v1.0-ONNX",
+    "modelPath": "onnx/model.onnx",
+    "recommendedDevice": "webgpu",
+    "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+    "variant": "fp32",
+    "voicePath": "voices/am_fenrir.bin"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "anton-latin-400-normal.woff2",
+    "package": "@fontsource/anton",
+    "version": "5.3.0",
+    "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+    "source": {
+      "type": "git",
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "directory": "fonts/google/anton"
+    }
+  },
+  {
+    "file": "space-grotesk-latin-wght-normal.woff2",
+    "package": "@fontsource-variable/space-grotesk",
+    "version": "5.3.0",
+    "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+    "source": {
+      "type": "git",
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "directory": "fonts/variable/space-grotesk"
+    }
+  },
+  {
+    "file": "inter-latin-wght-normal.woff2",
+    "package": "@fontsource-variable/inter",
+    "version": "5.3.0",
+    "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+    "source": {
+      "type": "git",
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "directory": "fonts/variable/inter"
+    }
+  },
+  {
+    "file": "ibm-plex-mono-latin-400-normal.woff2",
+    "package": "@fontsource/ibm-plex-mono",
+    "version": "5.3.0",
+    "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+    "source": {
+      "type": "git",
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "directory": "fonts/google/ibm-plex-mono"
+    }
+  }
+]

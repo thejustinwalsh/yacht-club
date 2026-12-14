@@ -1,0 +1,38 @@
+{
+  "meshes": [
+    {
+      "name": "tripo_node_8e684f7c-3e50-411d-aa27-c7183e395339",
+      "vertices": 14516,
+      "triangles": 23954,
+      "materials": [
+        "tripo_material_8e684f7c-3e50-411d-aa27-c7183e395339"
+      ],
+      "maxInfluences": 0
+    }
+  ],
+  "rigs": [],
+  "images": [
+    {
+      "name": "Color_8e684f7c-3e50-411d-aa27-c7183e395339",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "NormalGL_8e684f7c-3e50-411d-aa27-c7183e395339",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "ORM_8e684f7c-3e50-411d-aa27-c7183e395339",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  ],
+  "actions": []
+}

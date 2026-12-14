@@ -1,0 +1,14 @@
+# Mortgage payoff comparison reference
+
+Generated with the built-in image tool on 2026-09-29. Asset: `15-mortgage-payoff.png`.
+Independent synthetic visual reference; no private facts were supplied.
+
+## Exact prompt
+
+Create a polished high fidelity product UI mockup board for Yacht Club, a personal finance app about paying down debt and gaining agency. Not nautical: no anchors, yachts, luxury motifs, slogans or decorative subtitles. Board contains a dark desktop mortgage payoff comparison at left and a light phone adaptation at right, paired Afterhours style. Carbon #111014 graphite panels bone text, orange #FF784F baseline and violet #B49AFF accelerated scenario, acid yellow primary action; light mode bone #F4F1E9 chalk panels ink text violet #6435D7 orange #ED4B18. Bold condensed Anton-style hero amounts, Space Grotesk headings, Inter controls, small IBM Plex Mono metadata (illustrative typography). Crisp subtle borders, restrained rim lighting, minimal card nesting.
+Desktop title Mortgage. Small source line Statement • Sep 29, 2026. Principal hero $48,000.00. Below large section Payoff comparison. Compact money input labelled Extra monthly principal, value $150.00, acid button Compare. Status Proposed · No money moved. Large clear principal-versus-time chart with exactly two dashed projected descending paths from the SAME starting principal, orange labelled Scheduled payments and violet labelled With extra principal; violet reaches zero earlier. Sparse DOM-like labels and axes, no meaningless glowing blobs. Comparison metrics beneath chart: Principal cleared, Interest difference, Payments fewer. Use illustrative dates/numbers but no claims of guaranteed return. A compact costs note: Property taxes and insurance continue after payoff. Fine source/method disclosure: Fixed note rate · Monthly interest · Statement balance. Bottom expandable Payment schedule with table rows. Phone reflows same hierarchy single column, with concise input and Compare button, chart, then stacked metrics. No theme toggle, no chat box, no fake technical dashboard content. A tiny monochrome robotic cat head pull tab on outer screen edge is acceptable. This is a financial product mockup; keep all text purposeful and readable.
+
+## Implementation rules
+
+Image figures, dates, table arithmetic and curve shapes are illustrative. Use server-derived exact schedules. Show separate baseline and accelerated payoff dates; do not use the ambiguous generated “Principal cleared” metric. Both paths start at the same dated saved principal and remain labelled projections. Keep DOM labels and accessible schedule data; use the shared Glyph/Slug/TypeGPU surface and demand scheduler for vectors. No binary floating-point money stepping. Other charges and insurance remain explicitly excluded from the engine’s cash total. Scenario input does not reserve money or submit a payment. Use system theme and existing font assets, not generated image lettering.
+

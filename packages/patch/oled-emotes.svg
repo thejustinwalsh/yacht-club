@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="256" viewBox="0 0 2560 256">
+<!-- OLED artwork: complete replacement graphics, never anatomical pupils/lids.
+Frames: calm, blink 1, blink 2, closed, happy, focused, sleepy, surprised, sparkle, love. -->
+<defs><g id="screen"><ellipse cx="128" cy="128" rx="125" ry="125" fill="#000" stroke="none"/></g></defs>
+<g fill="#ffb64d" stroke="#ffb64d" stroke-linecap="round" stroke-linejoin="round">
+ <g><use href="#screen"/><rect x="107" y="51" width="42" height="148" rx="21" stroke="none"/></g>
+ <g transform="translate(256)"><use href="#screen"/><rect x="104" y="83" width="48" height="96" rx="24" stroke="none"/></g>
+ <g transform="translate(512)"><use href="#screen"/><rect x="96" y="115" width="64" height="35" rx="17" stroke="none"/></g>
+ <g transform="translate(768)"><use href="#screen"/><path d="M91 137H165" fill="none" stroke-width="12"/></g>
+ <g transform="translate(1024)"><use href="#screen"/><path d="M57 141Q128 39 199 141" fill="none" stroke-width="18"/></g>
+ <g transform="translate(1280)"><use href="#screen"/><path d="M71 115H185" fill="none" stroke-width="20"/></g>
+ <g transform="translate(1536)"><use href="#screen"/><path d="M70 119Q128 146 186 119" fill="none" stroke-width="13"/></g>
+ <g transform="translate(1792)"><use href="#screen"/><ellipse cx="128" cy="124" rx="43" ry="66" fill="none" stroke-width="17"/></g>
+ <g transform="translate(2048)"><use href="#screen"/><path d="M128 43Q145 107 191 126Q145 144 128 210Q111 144 65 126Q111 107 128 43Z" stroke="none"/></g>
+ <g transform="translate(2304)"><use href="#screen"/><path d="M128 184C107 164 61 127 66 93C71 58 108 55 128 86C148 55 185 58 190 93C195 127 149 164 128 184Z" stroke="none"/></g>
+</g></svg>

@@ -1,0 +1,62 @@
+# Local secrets and private runtime data
+.env
+.env.*
+!.env.example
+secrets/
+private/
+imports/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Development outputs
+node_modules/
+dist/
+.DS_Store
+*.blend1
+*.blend2
+.vitexec/
+.pnpm-store/
+.vinext/
+.cache/
+.vite/
+coverage/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+*.log
+*.har
+*.ycbak
+*.key
+*.pem
+*.p12
+*.pfx
+*.jwk
+*.jwk.json
+
+# Reproducible downloaded speech/runtime assets; keep provenance and licenses.
+/public/models/patch/*
+!/public/models/patch/LICENSE
+!/public/models/patch/manifest.json
+!/public/models/patch/README.md
+
+# Generated report bundles and browser-run artifacts. Keep selected synthetic previews.
+/docs/engineering/reports/ecs-library.html
+/docs/engineering/previews/*
+!/docs/engineering/previews/shared-spending-1456-dark.png
+!/docs/engineering/previews/shared-spending-820-light.png
+!/docs/engineering/previews/shared-spending-390-dark.png
+
+.next/
+*.tsbuildinfo
+
+# Generated before vinext so its public-file manifest includes the PWA runtime.
+/public/sw.js
+/public/workbox-v*/
+
+/public/offline-runtime/

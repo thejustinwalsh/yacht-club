@@ -1,0 +1,25 @@
+{
+  "name": "Yacht Club",
+  "short_name": "Yacht Club",
+  "description": "A clearer view of your next financial decision.",
+  "start_url": "/plan",
+  "scope": "/",
+  "display": "standalone",
+  "id": "/",
+  "theme_color": "#111014",
+  "background_color": "#111014",
+  "icons": [
+    {
+      "src": "/icons/yacht-club-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/yacht-club-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+import * as stylex from "@stylexjs/stylex";
+
+import { tokens } from "../../packages/ui/tokens.stylex";
+
+export const styles = stylex.create({
+  section: { display: "grid", gap: tokens.space4, minWidth: 0 },
+  pageLead: {
+    display: "grid",
+    gap: tokens.space2,
+    maxWidth: "62rem",
+  },
+  focusSurface: {
+    backgroundColor: tokens.colorSurfaceRaised,
+    borderInlineStartWidth: 3,
+    borderInlineStartColor: tokens.colorAccent,
+  },
+  evidenceSurface: {
+    backgroundColor: tokens.colorSurfaceSubtle,
+    borderColor: tokens.colorBorder,
+  },
+  focusArea: {
+    gap: tokens.space3,
+    containerName: "investment-focus",
+    containerType: "inline-size",
+  },
+  marketPanel: {
+    maxWidth: "62rem",
+  },
+  actions: {
+    alignItems: "center",
+    display: "flex",
+    flexWrap: "wrap",
+    gap: tokens.space2,
+    minWidth: 0,
+  },
+  workspace: {
+    display: "grid",
+    gap: tokens.space3,
+    minWidth: 0,
+  },
+  firstScan: {
+    display: "grid",
+    gap: tokens.space4,
+    minWidth: 0,
+    alignItems: "start",
+    "@container investment-focus (min-width: 56rem)": {
+      gridTemplateColumns: "minmax(0, 1fr) minmax(14rem, 0.34fr)",
+    },
+  },
+  decisionLead: { display: "grid", gap: tokens.space3, minWidth: 0 },
+  portfolioSupport: { minWidth: 0, alignSelf: "start" },
+  taxWorkspace: {
+    display: "grid",
+    gridTemplateColumns: "minmax(0, 1fr) 14rem",
+    gap: tokens.space6,
+    minWidth: 0,
+    "@container surface (max-width: 58rem)": { gridTemplateColumns: "minmax(0, 1fr)" },
+  },
+  taxHolding: {
+    display: "grid",
+    gap: tokens.space2,
+    borderBlockEndColor: tokens.colorBorder,
+    borderBlockEndStyle: "solid",
+    borderBlockEndWidth: 1,
+    paddingBlockEnd: tokens.space4,
+  },
+  taxQuantity: {
+    fontFamily: tokens.fontHero,
+    fontSize: "clamp(2rem, 5vw, 3.5rem)",
+    lineHeight: 1.1,
+    margin: 0,
+    color: tokens.colorText,
+  },
+  taxSaved: {
+    alignSelf: "start",
+    display: "grid",
+    gap: tokens.space4,
+    minWidth: 0,
+    borderInlineStartColor: tokens.colorBorder,
+    borderInlineStartStyle: "solid",
+    borderInlineStartWidth: 1,
+    paddingInlineStart: tokens.space5,
+    "@container surface (max-width: 58rem)": {
+      borderInlineStartWidth: 0,
+      borderBlockStartColor: tokens.colorBorder,
+      borderBlockStartStyle: "solid",
+      borderBlockStartWidth: 1,
+      paddingInlineStart: 0,
+      paddingBlockStart: tokens.space4,
+    },
+  },
+  taxFacts: {
+    display: "grid",
+    gap: tokens.space2,
+    margin: 0,
+    minWidth: 0,
+    color: tokens.colorText,
+    overflowWrap: "anywhere",
+  },
+  taxTerm: { color: tokens.colorTextMuted, fontSize: "0.875rem", marginBlockStart: tokens.space2 },
+  taxDefinition: { margin: 0, lineHeight: 1.4 },
+  holdingContext: {
+    maxWidth: "32rem",
+    minWidth: 0,
+    width: "100%",
+  },
+  rows: {
+    display: "grid",
+    gap: tokens.space2,
+    listStyle: "none",
+    margin: 0,
+    padding: 0,
+  },
+  heading: {
+    color: tokens.colorText,
+    fontFamily: tokens.fontHeading,
+    fontSize: "1.25rem",
+    letterSpacing: "-0.04em",
+    lineHeight: 1.05,
+    margin: 0,
+  },
+  notice: {
+    color: tokens.colorTextMuted,
+    fontFamily: tokens.fontUi,
+    lineHeight: 1.5,
+    margin: 0,
+  },
+  selection: { display: "grid", gap: tokens.space3, minWidth: 0 },
+  alert: {
+    color: tokens.colorDanger,
+    fontFamily: tokens.fontUi,
+    fontSize: "0.875rem",
+    fontWeight: 600,
+    lineHeight: 1.45,
+    margin: 0,
+  },
+});

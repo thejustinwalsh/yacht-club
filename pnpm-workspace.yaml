@@ -1,0 +1,17 @@
+packages:
+  - '.'
+  - 'packages/behaviors'
+  - 'tools/patch-preview'
+overrides:
+  fflate: 0.7.5
+# Exact versions already pinned and installed before the npm→pnpm migration.
+# Keep release-age protection for every other package/version.
+minimumReleaseAgeExclude:
+  - '@nkzw/fate@1.7.0'
+  - 'react-fate@1.7.0'
+  - 'browserslist@4.29.3'
+  - 'electron-to-chromium@1.5.440'
+  - 'enhanced-resolve@5.26.0'
+allowBuilds:
+  '@google/genai': false
+  esbuild: true

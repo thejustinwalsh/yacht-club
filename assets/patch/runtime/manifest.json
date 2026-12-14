@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "character": "Patch",
+  "application": "Yacht Club",
+  "status": "animation-candidate",
+  "coordinateSystem": "glTF +Y up; model forward +X",
+  "headBone": "head",
+  "tailTipBone": "tail.tip",
+  "clips": [
+    {
+      "name": "rest",
+      "durationSeconds": 0.03333333333333333,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "attend",
+      "durationSeconds": 0.9666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "look_left",
+      "durationSeconds": 1.1666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "look_right",
+      "durationSeconds": 1.1666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "point_left",
+      "durationSeconds": 1.5666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "point_right",
+      "durationSeconds": 1.5666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "point_up",
+      "durationSeconds": 1.5666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "thinking",
+      "durationSeconds": 2.3666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "explain",
+      "durationSeconds": 2.3666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "acknowledge",
+      "durationSeconds": 1.1666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "settle",
+      "durationSeconds": 1.3666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "idle_ear_flick",
+      "durationSeconds": 1.1666666666666667,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "playful_tilt",
+      "durationSeconds": 2.1666666666666665,
+      "loop": false,
+      "returnsToRest": true
+    },
+    {
+      "name": "travel_in_place",
+      "durationSeconds": 0.9666666666666667,
+      "loop": true,
+      "returnsToRest": true
+    }
+  ],
+  "limitations": [
+    "Automatic mesh remains soft at some panel seams.",
+    "Standalone GLB has static eyes. Preview supports OLED emote texture swaps and blink; lip sync is not implemented.",
+    "Point clips are bounded accents; runtime targeting needs clamped offsets and a UI connector.",
+    "Real iPad Safari, PWA and sustained performance testing remain required."
+  ],
+  "bones": 28,
+  "triangles": 23954,
+  "bytes": 4005316,
+  "face": {
+    "mode": "complete OLED emote texture replacements on original mesh",
+    "texture": "textures/eyes/oled-emotes.svg",
+    "runtime": "tools/patch-preview/eye-display.js",
+    "frames": 10
+  }
+}
